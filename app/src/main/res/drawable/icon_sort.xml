@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:autoMirrored="true" android:height="24dp" android:viewportHeight="24" android:viewportWidth="24" android:width="24dp">
+
+    <path
+        android:fillColor="@color/menu_selected"
+        android:pathData="M12,1
+                          A11.5,11.5 0 1,0 12,24
+                          A11.5,11.5 0 1,0 12, 1"/>
+
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M4.2,17h5.4v-1.8L4.2,15.2v1.8z
+                          M4.2,6.6v1.8h16.2L21,6.6L4.2,6.6z
+                          M4.2,12.9h10.8v-1.8L4.2,11.1v1.8z"/>
+</vector>
